@@ -1,0 +1,1296 @@
+{
+  "n": 184,
+  "scoring_with_reason_accuracy": 0.1957,
+  "scoring_question_only_accuracy": 0.0815,
+  "random_baseline": 0.0952,
+  "rows": [
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 29,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 44,
+      "gold": 9,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 130,
+      "gold": 24,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 20,
+      "gold": 16,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 53,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 32,
+      "gold": 14,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 129,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 21,
+      "gold": 15,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 37,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 31,
+      "gold": 16,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 69,
+      "gold": 50,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 86,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 67,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 25,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 24,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 74,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 5,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 20,
+      "gold": 18,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 33,
+      "gold": 32,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 51,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 32,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 13,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 93,
+      "gold": 32,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 121,
+      "gold": 82,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 32,
+      "gold": 9,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 12,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 9,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 5,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 44,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 91,
+      "gold": 9,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 59,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 52,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 49,
+      "gold": 30,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 17,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 17,
+      "gold": 16,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 83,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 32,
+      "gold": 29,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 16,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 124,
+      "gold": 39,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 21,
+      "gold": 20,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 130,
+      "gold": 32,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 67,
+      "gold": 51,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 5,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 16,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 20,
+      "gold": 12,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 113,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 123,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 21,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 28,
+      "gold": 24,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 19,
+      "gold": 15,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 40,
+      "gold": 18,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 129,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 17,
+      "gold": 12,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 106,
+      "gold": 22,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 8,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 25,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 129,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Hand-Crafted",
+      "n_steps": 95,
+      "gold": 25,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 2,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 7,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 7,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 5,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 7,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 2,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 4,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 5,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 2,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 5,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 5,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 3,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 9,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 8,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 5,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 4,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 7,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 6,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 0,
+      "reason_correct": true,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 9,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": true
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": true,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 5,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 0,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 6,
+      "gold": 4,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 8,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 5,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 10,
+      "gold": 2,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 1,
+      "reason_correct": false,
+      "question_correct": false
+    },
+    {
+      "split": "Algorithm-Generated",
+      "n_steps": 7,
+      "gold": 2,
+      "reason_correct": true,
+      "question_correct": false
+    }
+  ]
+}

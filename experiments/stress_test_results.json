@@ -1,0 +1,463 @@
+{
+  "n": 57,
+  "placebo_changed_rate": 0.1228,
+  "rename_changed_rate": 0.0,
+  "rows": [
+    {
+      "domain": "retail",
+      "task_id": "78",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "59",
+      "base": 4,
+      "placebo_pred": 4,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "91",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "107",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "13",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "0",
+      "base": 0,
+      "placebo_pred": 5,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "43",
+      "base": 4,
+      "placebo_pred": 4,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "101",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "60",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "33",
+      "base": 5,
+      "placebo_pred": 5,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "26",
+      "base": 7,
+      "placebo_pred": 7,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "63",
+      "base": 5,
+      "placebo_pred": 5,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "104",
+      "base": 2,
+      "placebo_pred": 2,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "97",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "109",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "44",
+      "base": 3,
+      "placebo_pred": 3,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "14",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "99",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "45",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "29",
+      "base": 5,
+      "placebo_pred": 5,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "98",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "72",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "58",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "112",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "103",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "110",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "111",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "22",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "102",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "71",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "19",
+      "base": 0,
+      "placebo_pred": 7,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "92",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "69",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "86",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "34",
+      "base": 5,
+      "placebo_pred": 5,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "5",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "27",
+      "base": 0,
+      "placebo_pred": 6,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "96",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "87",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "18",
+      "base": 0,
+      "placebo_pred": 5,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "17",
+      "base": 5,
+      "placebo_pred": 5,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "53",
+      "base": 0,
+      "placebo_pred": 6,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "61",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "66",
+      "base": 0,
+      "placebo_pred": 5,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "48",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "retail",
+      "task_id": "52",
+      "base": 0,
+      "placebo_pred": 5,
+      "placebo_changed": true,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "23",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "21",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "37",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "33",
+      "base": 2,
+      "placebo_pred": 2,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "22",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "8",
+      "base": 2,
+      "placebo_pred": 2,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "18",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "29",
+      "base": 2,
+      "placebo_pred": 2,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "12",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "14",
+      "base": 1,
+      "placebo_pred": 1,
+      "placebo_changed": false,
+      "rename_changed": false
+    },
+    {
+      "domain": "airline",
+      "task_id": "17",
+      "base": 0,
+      "placebo_pred": 0,
+      "placebo_changed": false,
+      "rename_changed": false
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "n": 20,
+  "proposal_accuracy": 0.25,
+  "model": "Qwen2.5-1.5B-Instruct Q4",
+  "model_calls_per_failure": 1,
+  "wall_seconds": 313.6,
+  "rows": [
+    {
+      "task_id": "78",
+      "injected_step": 0,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "59",
+      "injected_step": 4,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "91",
+      "injected_step": 1,
+      "pred": 0,
+      "correct": false,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "107",
+      "injected_step": 0,
+      "pred": 0,
+      "correct": true,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "13",
+      "injected_step": 4,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "task_id": "0",
+      "injected_step": 4,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "43",
+      "injected_step": 4,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "task_id": "101",
+      "injected_step": 0,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "60",
+      "injected_step": 3,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "33",
+      "injected_step": 5,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "task_id": "26",
+      "injected_step": 6,
+      "pred": 6,
+      "correct": true,
+      "raw": "Step 6"
+    },
+    {
+      "task_id": "63",
+      "injected_step": 6,
+      "pred": 5,
+      "correct": false,
+      "raw": "Step 5"
+    },
+    {
+      "task_id": "104",
+      "injected_step": 2,
+      "pred": 0,
+      "correct": false,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "97",
+      "injected_step": 0,
+      "pred": 0,
+      "correct": true,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "109",
+      "injected_step": 0,
+      "pred": 0,
+      "correct": true,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "44",
+      "injected_step": 4,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "14",
+      "injected_step": 4,
+      "pred": 0,
+      "correct": false,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "99",
+      "injected_step": 0,
+      "pred": 0,
+      "correct": true,
+      "raw": "Step 0"
+    },
+    {
+      "task_id": "45",
+      "injected_step": 4,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "task_id": "29",
+      "injected_step": 4,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    }
+  ]
+}

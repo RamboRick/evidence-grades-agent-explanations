@@ -1,0 +1,307 @@
+\documentclass{llncs}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[numbers]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xcolor}
+\definecolor{cRed}{HTML}{C0392B}
+\definecolor{cBlue}{HTML}{2F5D8A}
+\definecolor{cGreen}{HTML}{2E7D52}
+\definecolor{cGrey}{HTML}{5D6D7E}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\renewcommand{\bibname}{References}
+\renewcommand{\refname}{References}
+
+\title{Evidence Grades for Agent Failure Explanations: Scoring, Proposal, and Replay Verified Generation}
+\author{Fanghao Song \and Chang Liu}
+\institute{Ohio University}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When an LLM agent fails, several methods now claim to explain which step
+caused the failure. Some methods score each step and report the highest
+scoring one. Some ask a language model to propose a repair. Others generate
+candidate repairs and test them by replaying the execution in the
+environment. These explanations look similar in a report, but they rest on
+very different evidence. This paper audits the three families on the same
+failed trajectories, with the same success test and the same budget. We
+measure localization accuracy, whether the explanation can be verified by
+one replay, and the cost of producing it. The goal is a plain answer to a
+practical question. When an oversight reviewer receives an explanation of
+an agent failure, what evidence stands behind it, and what did that
+evidence cost?
+
+\keywords{Explainable AI \and LLM agents \and counterfactual explanation \and failure localization \and oversight}
+\end{abstract}
+
+\section{Introduction}
+
+An agent failure explanation is only useful if a reviewer can trust it.
+Current methods produce explanations in three ways. Scoring methods assign
+each step a responsibility score and name the top step. Proposal methods
+ask a language model to write a corrected step. Generation methods build
+candidate edits from the trajectory and replay each one in the environment,
+so a claimed repair is tested rather than asserted.
+
+The three families are usually evaluated on different data with different
+metrics, so their claims cannot be compared directly. This paper puts them
+on common ground.
+
+Our contributions are as follows.
+\begin{itemize}
+\item A common audit protocol for agent failure explanations, with one set
+of failed trajectories, one success test, and one budget accounting.
+\item An evidence grading for explanations. We grade a claim by what
+stands behind it, assertion, score, proposal, or replay verified flip,
+and we require each family to report its grade with its answer.
+\item Explanation stress tests. A placebo edit that should not matter, a
+renamed argument, and a shuffled step order must not move a sound
+explanation. A method that fails these tests is reading surface cues,
+not causes.
+\item A cost and verifiability frontier. We measure what each unit of
+evidence costs, so a deployment can choose a family by budget and by the
+grade of evidence it needs.
+\end{itemize}
+
+\section{Related Work}
+
+Recent work on agent failure explanation falls into three families that
+match the audit in this paper. Scoring methods read a finished trajectory
+and assign each step a responsibility score. Proposal methods ask a
+language model to write a correction. Generation methods build candidate
+edits and test them by replay. The families are usually evaluated apart,
+on different data and with different metrics, which is the gap this paper
+addresses.
+
+\subsection{Locating Agent Failure by Reading the Trace}
+
+The first benchmarks made the localization problem concrete. Who\&When
+collected 184 annotated failure logs from multi agent systems and showed
+that judge based methods can often name the failing agent while naming
+the exact step is much harder, with the best step accuracy at 14.2\%
+\citep{zhang2025whowhen}. MAST took a taxonomy view over more than 1600
+traces and grouped multi agent failures into 14 modes in three categories
+\citep{cemri2025mast}. AgentRx synthesized constraints from the task and
+combined them with a judge, improving step localization over earlier work
+on 170 annotated trajectories \citep{barke2026agentrx}. These
+studies share one setting. The agent acts through tools in an environment
+\citep{yao2023react}, reflects on feedback in words
+\citep{shinn2023reflexion}, and is graded by the final state of that
+environment \citep{yao2024taubench,liu2024agentbench,zhou2024webarena}.
+That final state grade is what makes an explanation testable. A claimed
+repair either reaches the goal state or it does not.
+
+Scale changed recently. Who\&When Pro built 12,326 failed trajectories
+with golden labels across 26 benchmarks and three modalities by replaying
+a successful prefix exactly, injecting one error, and continuing
+execution from that point \citep{liu2026whowhenpro}. Because the injected
+error is the only controlled change, the label is exact under the
+decisive error definition. This gives the field large scale ground truth
+for localization, and it also gives this audit a possible source of
+failed trajectories with known answers.
+
+\subsection{Scoring, Proposal, and Generation}
+
+Three recent lines show the family split clearly. VERDICT is the scoring
+end. It extracts a structural causal model from the agent architecture and
+scores steps with deterministic counterfactual computations, with no
+generative model calls and no alternate action executed, reaching 64.1\%
+agent level and 29.3\% exact step accuracy on Who\&When
+\citep{zhao2026verdict}. CausalFlow is the proposal end. It prompts a
+language model with step content, dependency context, and failure
+feedback to propose minimally edited repairs, then validates them, and
+reports converting 42.7\% of failed executions across four benchmarks
+\citep{bonagiri2026causalflow}. DoVer sits between proposal and
+generation. It forms failure hypotheses from logs, edits messages or
+plans, and resumes execution to verify each hypothesis, flipping 18 to
+28\% of failed trials on two benchmarks \citep{ma2026dover}.
+
+Generation methods test edits directly. Causal Agent Replay models a run
+as a structural causal model, intervenes on one step, and re-executes
+under the same stochastic policy to measure how the outcome distribution
+shifts, with a point of commitment rule and a Shapley estimator for
+interacting steps \citep{shah2026car}. Our earlier work on
+trajectory neighborhood boundary explanation generates candidate tool
+argument edits from observations, the instruction, tool schemas, and read
+only lookups, with no language model proposing repairs, and reports the
+smallest edit that flips failure to success under replay.
+
+What is missing is a measured
+comparison. Nobody has yet run scoring, proposal, and generation methods
+on the same failures with the same success test and the same budget, and
+reported accuracy, verifiability, and cost side by side.
+
+\subsection{Counterfactual Explanation and Its Evaluation}
+
+The audit also draws on the older explanation literature. Counterfactual
+explanation asks for the smallest change that flips a decision
+\citep{wachter2017counterfactual}, and later work made such explanations
+diverse and feasible \citep{mothilal2020dice}. Local surrogate and
+attribution methods explain one prediction at a time
+\citep{ribeiro2016lime,lundberg2017shap}, rule based methods explain from
+a generated neighborhood \citep{guidotti2018lore}, and anchors explain
+with high precision rules \citep{ribeiro2018anchors}. Surveys organize
+these families and their evaluation problems \citep{guidotti2018survey}.
+In reinforcement learning, counterfactual explanations for continuous
+actions already treat the executed action as the unit of explanation
+\citep{dong2025counterfactual}. Our own line extends generated
+neighborhood explanation with verbatim boundary identification from
+static classification to agent trajectories \citep{zeng2021verbatim}.
+
+Evaluation of explanations is moving toward behavior. AXIS lets a
+language model interrogate an environment simulator with what if queries
+and builds the explanation from the answers \citep{gyevnar2026axis}.
+Interpretable models are preferred over post hoc explanations in high
+stakes decisions when both reach similar accuracy
+\citep{rudin2019stop}, and explanation research has long argued that a
+good explanation is selective and contrastive rather than complete
+\citep{miller2019explanation}. These works share one lesson. An
+explanation claim should be checked against behavior under intervention,
+not only against a judge reading the same trace. The audit in this paper
+applies that lesson to the three explanation families themselves.
+
+\subsection{The Wider Landscape}
+
+A recent survey of 55 papers on trajectory analysis \citep{wang2026survey}
+organizes the field around failure taxonomy, attribution, enhancement,
+monitoring tools, and benchmarks. Attribution methods fall into pattern
+mining across traces, language model reasoning over a trace, trained
+tracer models, and runtime intervention. Reported exact step accuracy on
+Who\&When ranges roughly from 25\% to 52\% across studies, with the
+survey warning that datasets, observability, and protocols differ enough
+to muddy comparison. That warning is the gap this paper addresses. The
+survey also argues attribution should be judged by whether it helps
+repair and reduces debugging effort, not only by whether it names the
+right step. Evidence grades and stress tests are one concrete way to
+report that difference. A replay verified explanation can be handed to a
+repair loop. An assertion cannot, however accurate it looks in a table.
+
+Recent published work fills each family. TraceElephant \citep{chen2026traceelephant}
+provides full traces with reproducible environments, the closest benchmark
+to replay based auditing. Scope delineation before localization
+\citep{sun2026sdbl} is the proposal family done well, reaching about 28\%
+to 33\% step accuracy on Who\&When at high token cost. AgenTracer
+\citep{zhang2026agentracer} builds labels by counterfactual replay and
+fault injection, then trains a tracer model, direct evidence that replay
+labels beat judge labels. Spectrum based attribution \citep{ge2026famas}
+scores steps from repeated executions, a scoring method that uses replay
+variation rather than trace reading. The need for shared evaluation is
+older than agents. Counterfactual explanation evaluation has known
+deficits \citep{keane2021counterfactual}, and faithfulness was already
+argued to be graded rather than binary \citep{jacovi2020faithfulness}.
+Evidence grades carry that argument to agent failures.
+
+\section{Audit Protocol}
+
+\subsection{Failed Trajectories}
+
+\subsection{The Three Explanation Families}
+
+\subsection{Innovation: Evidence Grades and Stress Tests}
+
+The audit is not only a comparison table. Two parts are new. First,
+evidence grading. Every explanation leaves the audit with a grade that
+states what was actually checked, from an unverified assertion to a flip
+verified by replay under a stated budget. Second, stress tests. We apply
+placebo edits, argument renaming, and step shuffling that preserve the
+true cause. A sound explanation stays on the same step. A method whose
+answer moves is sensitive to surface form, and the audit reports that
+sensitivity as a first class result, next to accuracy and cost.
+
+\subsection{Metrics and Budget Accounting}
+
+\section{Experiments}
+
+\subsection{Setup}
+
+Pilot setting. The same 57 injected failures used to validate trajectory
+neighborhood boundary explanation, covering every eligible retail and
+airline task in $\tau$-bench \citep{yao2024taubench}. One argument of one
+mutating step is corrupted, so the decisive step is known. Generation
+numbers are the boundary search result on this set. Scoring is a no
+replay provenance scorer. Each step is scored by argument values with no
+source in earlier observations or the user instruction, with extra weight
+on address and airport fields that disagree with the instruction. The
+highest scoring step is the explanation. Random picks a step uniformly.
+
+\begin{table}
+\centering
+\caption{Pilot audit on 57 injected failures. Accuracy, evidence grade, and replay cost.}
+\label{tab:pilot}
+\begin{tabular}{lccc}
+\toprule
+Family & Accuracy & Evidence grade & Replays \\
+\midrule
+Random step & 0.28 & assertion & 0 \\
+Scoring, provenance & 0.37 & score & 0 \\
+Proposal, local judge (20 cases) & 0.25 & proposal & 0, 1 model call \\
+Generation, boundary search & 0.79 & replay verified & 159 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:pilot} is the frontier in miniature. Scoring is free and
+barely beats random, because a corrupted value usually has provenance. It
+was seen somewhere in the trace, just in the wrong place. Generation pays
+about 159 replays per failure and more than doubles scoring accuracy,
+and its answer carries a flip that one replay can check. The proposal family, a local Qwen2.5 1.5B judge naming the step from the
+trace alone, reaches 0.25 on the first 20 retail cases with one model
+call per failure. A small judge guesses. A larger judge may do better,
+and the audit records model size and calls as part of its budget, but its
+answer still carries no flip evidence.
+
+\subsection{Stress Test Pilot}
+
+We append one irrelevant step with unseen values to each failed
+trajectory. The true cause does not move. The scoring answer moves in
+12.3\% of the 57 cases, pulled by values with no provenance in a step
+that changed nothing. Renaming the zip argument moves no answer, because
+the scorer treats both names as address fields. A boundary search answer
+cannot be pulled this way. The placebo step edits do not flip the
+outcome, so the smallest flipping edit stays where it was. Sensitivity
+to surface form is therefore a measurable property of a family, not a
+matter of taste.
+
+\subsection{Second Dataset: Who and When}
+
+The audit also runs on Who\&When \citep{zhang2025whowhen}, 184 annotated
+multi agent failures with a decisive error step. These traces are text,
+with no environment to replay, so generation cannot run there. That is
+itself an audit finding. The highest evidence grade needs a replayable
+environment. A TF IDF scoring method that ranks steps by similarity to
+the annotated failure reason reaches 0.20 exact step accuracy, against a
+0.10 random baseline and 0.29 reported for structured counterfactual
+scoring with the same reason available \citep{zhao2026verdict}. Scoring
+with only the question and expected answer falls to 0.08, below random.
+The reason text carries most of the signal, which means scoring numbers
+must state what the scorer was allowed to read. The same pattern holds on
+AgentRx \citep{barke2026agentrx}. On its Magentic One subset, 44 traces
+averaging 50 steps, TF IDF scoring against the annotated step reason
+reaches 0.20 exact step accuracy against a 0.05 random baseline, while
+scoring with only the user question reaches 0.00. Longer traces make
+exact step localization harder, and the reason text again carries the
+signal.
+
+\subsection{Localization Accuracy}
+
+\subsection{Replay Verifiability}
+
+\subsection{Cost}
+
+\subsection{Where Each Family Fails}
+
+\section{Limitations and Next Steps}
+
+\section{Data and Code Availability}
+
+\section{Conclusion}
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}
