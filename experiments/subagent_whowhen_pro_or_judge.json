@@ -1,0 +1,170 @@
+{
+  "dataset": "Who&When (fallback; Who&When Pro data not downloadable from project page without HF)",
+  "method": "proposal judge, local Qwen2.5-1.5B-Instruct Q4, temperature 0, trace truncated 400 chars/step, 6000 chars total",
+  "n": 20,
+  "exact_step_accuracy": 0.05,
+  "random_baseline": 0.1158,
+  "wall_seconds": 836.6,
+  "rows": [
+    {
+      "file": "Algorithm-Generated/1.json",
+      "n_steps": 6,
+      "gold_step": 0,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "file": "Algorithm-Generated/10.json",
+      "n_steps": 10,
+      "gold_step": 5,
+      "pred": 6,
+      "correct": false,
+      "raw": "Step 6"
+    },
+    {
+      "file": "Algorithm-Generated/100.json",
+      "n_steps": 10,
+      "gold_step": 2,
+      "pred": 6,
+      "correct": false,
+      "raw": "Step 6"
+    },
+    {
+      "file": "Algorithm-Generated/101.json",
+      "n_steps": 8,
+      "gold_step": 2,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "file": "Algorithm-Generated/102.json",
+      "n_steps": 10,
+      "gold_step": 1,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "file": "Algorithm-Generated/103.json",
+      "n_steps": 10,
+      "gold_step": 3,
+      "pred": 5,
+      "correct": false,
+      "raw": "Step 5"
+    },
+    {
+      "file": "Algorithm-Generated/104.json",
+      "n_steps": 10,
+      "gold_step": 0,
+      "pred": 6,
+      "correct": false,
+      "raw": "Step 6"
+    },
+    {
+      "file": "Algorithm-Generated/105.json",
+      "n_steps": 8,
+      "gold_step": 6,
+      "pred": 5,
+      "correct": false,
+      "raw": "Step 5"
+    },
+    {
+      "file": "Algorithm-Generated/106.json",
+      "n_steps": 6,
+      "gold_step": 0,
+      "pred": 1,
+      "correct": false,
+      "raw": "Step 1"
+    },
+    {
+      "file": "Algorithm-Generated/107.json",
+      "n_steps": 8,
+      "gold_step": 6,
+      "pred": 4,
+      "correct": false,
+      "raw": "Step 4"
+    },
+    {
+      "file": "Algorithm-Generated/108.json",
+      "n_steps": 10,
+      "gold_step": 8,
+      "pred": 6,
+      "correct": false,
+      "raw": "Step 6"
+    },
+    {
+      "file": "Algorithm-Generated/109.json",
+      "n_steps": 10,
+      "gold_step": 1,
+      "pred": 6,
+      "correct": false,
+      "raw": "Step 6"
+    },
+    {
+      "file": "Algorithm-Generated/11.json",
+      "n_steps": 10,
+      "gold_step": 6,
+      "pred": 8,
+      "correct": false,
+      "raw": "Step 8"
+    },
+    {
+      "file": "Algorithm-Generated/110.json",
+      "n_steps": 9,
+      "gold_step": 5,
+      "pred": 3,
+      "correct": false,
+      "raw": "Step 3"
+    },
+    {
+      "file": "Algorithm-Generated/111.json",
+      "n_steps": 10,
+      "gold_step": 8,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "file": "Algorithm-Generated/112.json",
+      "n_steps": 10,
+      "gold_step": 4,
+      "pred": 4,
+      "correct": true,
+      "raw": "Step 4"
+    },
+    {
+      "file": "Algorithm-Generated/113.json",
+      "n_steps": 9,
+      "gold_step": 7,
+      "pred": 4,
+      "correct": false,
+      "raw": "Step 4"
+    },
+    {
+      "file": "Algorithm-Generated/114.json",
+      "n_steps": 7,
+      "gold_step": 1,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "file": "Algorithm-Generated/115.json",
+      "n_steps": 7,
+      "gold_step": 1,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    },
+    {
+      "file": "Algorithm-Generated/116.json",
+      "n_steps": 10,
+      "gold_step": 7,
+      "pred": 2,
+      "correct": false,
+      "raw": "Step 2"
+    }
+  ]
+}

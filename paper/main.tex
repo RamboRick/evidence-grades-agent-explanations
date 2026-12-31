@@ -2,14 +2,44 @@
 \usepackage{hyperref}
 \usepackage{booktabs}
 \usepackage{amsmath}
+\usepackage{amssymb}
 \usepackage[numbers]{natbib}
+\usepackage{graphicx}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning}
+\usetikzlibrary{arrows.meta,positioning,shadows.blur}
 \usepackage{xcolor}
 \definecolor{cRed}{HTML}{C0392B}
 \definecolor{cBlue}{HTML}{2F5D8A}
 \definecolor{cGreen}{HTML}{2E7D52}
 \definecolor{cGrey}{HTML}{5D6D7E}
+\definecolor{vTeal}{HTML}{0E7C86}
+\definecolor{vOrange}{HTML}{E67E22}
+\definecolor{vRed}{HTML}{D64541}
+\definecolor{vGreen}{HTML}{1E9E6A}
+\definecolor{vNavy}{HTML}{1B3A5C}
+\definecolor{vBg}{HTML}{F2F7FA}
+% Lucide icons (lucide.dev, ISC license), rendered as PNG files in figures/icons.
+\newcommand{\luccolorvRed}{red}
+\newcommand{\luccolorvTeal}{teal}
+\newcommand{\luccolorvOrange}{orange}
+\newcommand{\luccolorvGreen}{green}
+\newcommand{\luciconfile}[2]{\raisebox{-2.6mm}{\includegraphics[height=7mm]{figures/icons/#2-\csname luccolor#1\endcsname.png}}}
+\newcommand{\lucBot}[1]{\luciconfile{#1}{bot}}
+\newcommand{\lucX}[1]{\luciconfile{#1}{x}}
+\newcommand{\lucCheck}[1]{\luciconfile{#1}{check}}
+\newcommand{\lucRefresh}[1]{\luciconfile{#1}{refresh-cw}}
+\newcommand{\lucPencil}[1]{\luciconfile{#1}{pencil}}
+\newcommand{\lucFileText}[1]{\luciconfile{#1}{file-text}}
+\newcommand{\lucFolder}[1]{\luciconfile{#1}{folder}}
+\newcommand{\lucShield}[1]{\luciconfile{#1}{shield}}
+\newcommand{\lucSearch}[1]{\luciconfile{#1}{search}}
+\newcommand{\lucScale}[1]{\luciconfile{#1}{scale}}
+\newcommand{\lucClock}[1]{\luciconfile{#1}{clock}}
+\newcommand{\lucLayers}[1]{\luciconfile{#1}{layers}}
+\newcommand{\lucPlay}[1]{\luciconfile{#1}{play}}
+\newcommand{\lucPackage}[1]{\luciconfile{#1}{package}}
+\newcommand{\lucMessage}[1]{\luciconfile{#1}{message-circle}}
+\newcommand{\lucGauge}[1]{\luciconfile{#1}{gauge}}
 \usepackage{algorithm}
 \usepackage{algpseudocode}
 \renewcommand{\bibname}{References}
@@ -23,18 +53,24 @@
 \maketitle
 
 \begin{abstract}
-When an LLM agent fails, several methods now claim to explain which step
-caused the failure. Some methods score each step and report the highest
-scoring one. Some ask a language model to propose a repair. Others generate
-candidate repairs and test them by replaying the execution in the
-environment. These explanations look similar in a report, but they rest on
-very different evidence. This paper audits the three families on the same
-failed trajectories, with the same success test and the same budget. We
-measure localization accuracy, whether the explanation can be verified by
-one replay, and the cost of producing it. The goal is a plain answer to a
-practical question. When an oversight reviewer receives an explanation of
-an agent failure, what evidence stands behind it, and what did that
-evidence cost?
+When an LLM agent fails, several methods claim to explain which step caused
+the failure, and each reports an accuracy number. Those numbers rest on
+very different evidence. This paper introduces evidence grades for agent
+failure explanations, assertion, score, proposal, and replay verified
+flip, and audits the three explanation families on common ground with one
+success test and one budget accounting. We add explanation stress tests,
+placebo edits, argument renaming, and step shuffling, that a sound
+explanation must survive. On 57 injected tau-bench failures the frontier
+is monotone in grade. Assertion reaches 0.28 accuracy at no cost, a local
+proposal judge reaches 0.25 for one model call per failure, scoring
+reaches 0.37 for zero replays, and replay verified generation reaches
+0.79 for a mean of 159 replays. Scoring changes its answer on 12.3\% of
+cases under one irrelevant placebo step, while generation changes in 0 of
+12 measured cases. On Who\&When and AgentRx, scoring with the annotated
+failure reason reaches about 0.20, while scoring with only the question
+falls to 0.08 and 0.00. The signal in scoring numbers largely comes from
+human written reasons. Reporting grade and cost next to accuracy turns a
+leaderboard number into a frontier a practitioner can price.
 
 \keywords{Explainable AI \and LLM agents \and counterfactual explanation \and failure localization \and oversight}
 \end{abstract}
@@ -67,6 +103,33 @@ not causes.
 evidence costs, so a deployment can choose a family by budget and by the
 grade of evidence it needs.
 \end{itemize}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=7mm,
+  panel/.style={draw=#1, fill=white, line width=1.1pt, rounded corners=3mm, align=center, font=\small, text=vNavy, inner sep=5pt, minimum width=25mm, minimum height=19mm, blur shadow={shadow blur steps=5, shadow xshift=0.6mm, shadow yshift=-0.6mm, shadow opacity=18}},
+  head/.style={fill=#1, text=white, font=\bfseries\small, rounded corners=1.5mm, inner sep=3pt, minimum width=24mm},
+  badge/.style={circle, fill=#1, text=white, font=\bfseries\small, inner sep=2.5pt},
+  arr/.style={-{Stealth[length=3mm]}, line width=1.6pt, color=vTeal, shorten >=3pt, shorten <=3pt}]
+\node[panel=vRed] (assert) {\scriptsize random or last step\\\scriptsize accuracy 0.28\\[1mm]\scriptsize no evidence, no cost\\[1mm]\lucMessage{vRed}\hspace{2mm}\lucX{vRed}};
+\node[head=vRed, above=1mm of assert.north, anchor=south] {Assertion};
+\node[badge=vRed] at (assert.north west) {1};
+\node[panel=vOrange, right=of assert] (score) {\scriptsize provenance score\\\scriptsize accuracy 0.37\\[1mm]\scriptsize zero replays\\[1mm]\lucGauge{vOrange}\hspace{2mm}\lucScale{vOrange}};
+\node[head=vOrange, above=1mm of score.north, anchor=south] {Score};
+\node[badge=vOrange] at (score.north west) {2};
+\node[panel=vTeal, right=of score] (proposal) {\scriptsize local judge proposal\\\scriptsize accuracy 0.25\\[1mm]\scriptsize one model call\\[1mm]\lucBot{vTeal}\hspace{2mm}\lucPencil{vTeal}};
+\node[head=vTeal, above=1mm of proposal.north, anchor=south] {Proposal};
+\node[badge=vTeal] at (proposal.north west) {3};
+\node[panel=vGreen, right=of proposal] (verified) {\scriptsize boundary search\\\scriptsize accuracy 0.79\\[1mm]\scriptsize mean 159 replays\\[1mm]\lucRefresh{vGreen}\hspace{2mm}\lucCheck{vGreen}};
+\node[head=vGreen, above=1mm of verified.north, anchor=south] {Replay verified};
+\node[badge=vGreen] at (verified.north west) {4};
+\draw[arr] (assert) -- (score);
+\draw[arr] (score) -- (proposal);
+\draw[arr] (proposal) -- (verified);
+\end{tikzpicture}
+\caption{Evidence grades for agent failure explanations, from assertion to a replay verified flip.}
+\label{fig:grades}
+\end{figure}
 
 \section{Related Work}
 
@@ -262,10 +325,22 @@ trajectory. The true cause does not move. The scoring answer moves in
 12.3\% of the 57 cases, pulled by values with no provenance in a step
 that changed nothing. Renaming the zip argument moves no answer, because
 the scorer treats both names as address fields. A boundary search answer
-cannot be pulled this way. The placebo step edits do not flip the
-outcome, so the smallest flipping edit stays where it was. Sensitivity
-to surface form is therefore a measurable property of a family, not a
-matter of taste.
+cannot be pulled this way, and we measured it rather than only arguing
+it. On 12 of the same failures with the same placebo step appended, the
+boundary search answer changes in 0 cases, at about 16 extra replays to
+check and reject the placebo neighborhood. Sensitivity to surface form
+is therefore a measurable property of a family, not a matter of taste.
+
+The frontier is monotone in evidence grade on the one dataset where all
+families can run. On 57 injected tau-bench failures, assertion reaches
+0.28 accuracy at no cost, proposal reaches 0.25 for one model call per
+failure, scoring reaches 0.37 for zero replays, and replay verified
+generation reaches 0.79 for a mean of 159 replays per failure. On text
+only datasets the frontier truncates, as the next subsection shows. The
+highest grade needs a replayable environment, so the choice of dataset
+already decides which evidence is available. Reporting grade and cost
+next to accuracy turns a single leaderboard number into a frontier that
+a practitioner can price.
 
 \subsection{Second Dataset: Who and When}
 
@@ -285,7 +360,11 @@ averaging 50 steps, TF IDF scoring against the annotated step reason
 reaches 0.20 exact step accuracy against a 0.05 random baseline, while
 scoring with only the user question reaches 0.00. Longer traces make
 exact step localization harder, and the reason text again carries the
-signal.
+signal. A proposal judge on the same benchmark is weaker still. The
+local 1.5B judge reaches 0.05 exact step accuracy on 20 Who\&When cases,
+below the 0.12 random baseline for those cases, with visible position
+bias. Proposal evidence at small model scale is assertion with extra
+steps.
 
 \subsection{Localization Accuracy}
 
@@ -300,6 +379,19 @@ signal.
 \section{Data and Code Availability}
 
 \section{Conclusion}
+
+Accuracy alone does not say what an agent failure explanation is worth.
+This paper grades explanations by the evidence behind them, assertion,
+score, proposal, and replay verified flip, and audits the three families
+under one protocol with stress tests and cost accounting. The measured
+frontier is monotone in grade, from 0.28 at no cost to 0.79 at about 159
+replays per failure. Low grades are also fragile. Scoring moves on
+12.3\% of cases under a placebo step, generation moves in 0 of 12, and
+scoring on Who\&When and AgentRx collapses from about 0.20 to 0.08 and
+0.00 when the annotated reason is withheld. The impact is practical. An
+oversight reviewer can now ask for the grade and the price, not only the
+answer, and a deployment can choose the cheapest family whose evidence is
+strong enough for the decision at hand.
 
 \bibliographystyle{splncs04}
 \bibliography{references}

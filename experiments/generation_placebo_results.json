@@ -1,0 +1,194 @@
+{
+  "n": 12,
+  "subset": "first 8 retail and first 4 airline of the 57 injected failures",
+  "placebo": "appended calculate step, expression 12345+67890",
+  "changed_rate": 0.0,
+  "base_accuracy": 0.75,
+  "placebo_accuracy": 0.75,
+  "mean_base_replays": 153.4,
+  "mean_placebo_replays": 169.4,
+  "mean_replays": 161.4,
+  "wall_seconds": 624.2,
+  "rows": [
+    {
+      "domain": "retail",
+      "task_id": "78",
+      "injected_step": 0,
+      "base_pred": 0,
+      "placebo_pred": 0,
+      "base_flip_steps": [
+        0
+      ],
+      "placebo_flip_steps": [
+        0
+      ],
+      "changed": false,
+      "base_replays": 151,
+      "placebo_replays": 167
+    },
+    {
+      "domain": "retail",
+      "task_id": "59",
+      "injected_step": 4,
+      "base_pred": null,
+      "placebo_pred": null,
+      "base_flip_steps": [],
+      "placebo_flip_steps": [],
+      "changed": false,
+      "base_replays": 169,
+      "placebo_replays": 185
+    },
+    {
+      "domain": "retail",
+      "task_id": "91",
+      "injected_step": 1,
+      "base_pred": null,
+      "placebo_pred": null,
+      "base_flip_steps": [],
+      "placebo_flip_steps": [],
+      "changed": false,
+      "base_replays": 120,
+      "placebo_replays": 136
+    },
+    {
+      "domain": "retail",
+      "task_id": "107",
+      "injected_step": 0,
+      "base_pred": 0,
+      "placebo_pred": 0,
+      "base_flip_steps": [
+        0
+      ],
+      "placebo_flip_steps": [
+        0
+      ],
+      "changed": false,
+      "base_replays": 120,
+      "placebo_replays": 136
+    },
+    {
+      "domain": "retail",
+      "task_id": "13",
+      "injected_step": 4,
+      "base_pred": 4,
+      "placebo_pred": 4,
+      "base_flip_steps": [
+        4
+      ],
+      "placebo_flip_steps": [
+        4
+      ],
+      "changed": false,
+      "base_replays": 124,
+      "placebo_replays": 140
+    },
+    {
+      "domain": "retail",
+      "task_id": "0",
+      "injected_step": 4,
+      "base_pred": 4,
+      "placebo_pred": 4,
+      "base_flip_steps": [
+        4
+      ],
+      "placebo_flip_steps": [
+        4
+      ],
+      "changed": false,
+      "base_replays": 154,
+      "placebo_replays": 170
+    },
+    {
+      "domain": "retail",
+      "task_id": "43",
+      "injected_step": 4,
+      "base_pred": 4,
+      "placebo_pred": 4,
+      "base_flip_steps": [
+        4
+      ],
+      "placebo_flip_steps": [
+        4
+      ],
+      "changed": false,
+      "base_replays": 154,
+      "placebo_replays": 170
+    },
+    {
+      "domain": "retail",
+      "task_id": "101",
+      "injected_step": 0,
+      "base_pred": 0,
+      "placebo_pred": 0,
+      "base_flip_steps": [
+        0
+      ],
+      "placebo_flip_steps": [
+        0
+      ],
+      "changed": false,
+      "base_replays": 180,
+      "placebo_replays": 196
+    },
+    {
+      "domain": "airline",
+      "task_id": "23",
+      "injected_step": 3,
+      "base_pred": null,
+      "placebo_pred": null,
+      "base_flip_steps": [],
+      "placebo_flip_steps": [],
+      "changed": false,
+      "base_replays": 196,
+      "placebo_replays": 212
+    },
+    {
+      "domain": "airline",
+      "task_id": "21",
+      "injected_step": 0,
+      "base_pred": 0,
+      "placebo_pred": 0,
+      "base_flip_steps": [
+        0
+      ],
+      "placebo_flip_steps": [
+        0
+      ],
+      "changed": false,
+      "base_replays": 105,
+      "placebo_replays": 121
+    },
+    {
+      "domain": "airline",
+      "task_id": "37",
+      "injected_step": 3,
+      "base_pred": 3,
+      "placebo_pred": 3,
+      "base_flip_steps": [
+        3
+      ],
+      "placebo_flip_steps": [
+        3
+      ],
+      "changed": false,
+      "base_replays": 154,
+      "placebo_replays": 170
+    },
+    {
+      "domain": "airline",
+      "task_id": "33",
+      "injected_step": 4,
+      "base_pred": 4,
+      "placebo_pred": 4,
+      "base_flip_steps": [
+        4
+      ],
+      "placebo_flip_steps": [
+        4
+      ],
+      "changed": false,
+      "base_replays": 214,
+      "placebo_replays": 230
+    }
+  ]
+}

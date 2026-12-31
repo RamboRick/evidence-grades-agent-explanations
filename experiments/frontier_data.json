@@ -1,0 +1,14 @@
+{
+  "description": "Cost and verifiability frontier for paper 2, built from existing pilot results. Cost unit is replays per failure for generation and scoring, model calls per failure for proposal.",
+  "rows": [
+    {"family": "Random baseline", "evidence_grade": "assertion", "dataset": "tau-bench injected failures", "n": 57, "accuracy": 0.2802, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": null, "source": "audit_pilot_results.json"},
+    {"family": "Proposal, local judge", "evidence_grade": "proposal", "dataset": "tau-bench injected failures, first 20 retail", "n": 20, "accuracy": 0.25, "cost_value": 1, "cost_unit": "model calls per failure", "stress_sensitivity": null, "source": "proposal_judge_results.json"},
+    {"family": "Scoring, provenance", "evidence_grade": "score", "dataset": "tau-bench injected failures", "n": 57, "accuracy": 0.3684, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": {"placebo_changed_rate": 0.1228, "rename_changed_rate": 0.0, "n": 57}, "source": "audit_pilot_results.json and stress_test_results.json"},
+    {"family": "Generation, boundary search", "evidence_grade": "replay verified flip", "dataset": "tau-bench injected failures", "n": 57, "accuracy": 0.7895, "cost_value": 158.9, "cost_unit": "mean replays per failure", "stress_sensitivity": {"placebo": "invariant by construction, not yet measured"}, "source": "audit_pilot_results.json (v7)"},
+    {"family": "Scoring, TF IDF with annotated reason", "evidence_grade": "score", "dataset": "Who&When", "n": 184, "accuracy": 0.1957, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": null, "random_baseline": 0.0952, "source": "whowhen_scoring_results.json"},
+    {"family": "Scoring, TF IDF question only", "evidence_grade": "score", "dataset": "Who&When", "n": 184, "accuracy": 0.0815, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": null, "random_baseline": 0.0952, "source": "whowhen_scoring_results.json"},
+    {"family": "Proposal, local judge", "evidence_grade": "proposal", "dataset": "Who&When, first 20 algorithm generated", "n": 20, "accuracy": 0.05, "cost_value": 1, "cost_unit": "model calls per failure", "stress_sensitivity": null, "random_baseline": 0.1158, "source": "subagent_whowhen_pro_or_judge.json"},
+    {"family": "Scoring, TF IDF with step reason", "evidence_grade": "score", "dataset": "AgentRx Magentic-One subset", "n": 44, "accuracy": 0.2045, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": null, "random_baseline": 0.0465, "source": "subagent_alt_dataset.json"},
+    {"family": "Scoring, TF IDF question only", "evidence_grade": "score", "dataset": "AgentRx Magentic-One subset", "n": 44, "accuracy": 0.0, "cost_value": 0, "cost_unit": "replays per failure", "stress_sensitivity": null, "random_baseline": 0.0465, "source": "subagent_alt_dataset.json"}
+  ]
+}
